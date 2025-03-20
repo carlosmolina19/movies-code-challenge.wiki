@@ -48,7 +48,7 @@ The project is structured to separate concerns and promote a clean, maintainable
 
 ---
 
-## UML Diagram
+## UML Class Diagram
 ![Class diagram](https://github.com/carlosmolina19/movies-code-challenge/blob/develop/docs/movies-list-scene.drawio.png)
 [Download](https://github.com/carlosmolina19/movies-code-challenge/blob/develop/docs/movies-list-scene.drawio)
 ---
